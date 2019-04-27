@@ -5,7 +5,7 @@ By executing tasks within the profession, a player gains progression points with
 ### Contents
 1. [Obtaining a profession](https://github.com/iBaminian/BamcraftWiki/wiki/Professions#Obtaining_a_profession)
 2. [Leaving a profession](https://github.com/iBaminian/BamcraftWiki/wiki/Professions#Leaving_a_profession)
-3. [List of professions](https://github.com/iBaminian/BamcraftWiki/wiki/Professions#List of professions)
+3. [List of professions](https://github.com/iBaminian/BamcraftWiki/wiki/Professions#List_of_professions)
 
 
 ## Obtaining a profession
