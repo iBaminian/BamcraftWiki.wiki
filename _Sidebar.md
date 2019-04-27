@@ -3,7 +3,7 @@
 * [Weapons](https://github.com/iBaminian/BamcraftWiki/wiki/Weapons)
 * [Armor](https://github.com/iBaminian/BamcraftWiki/wiki/Armor)
 
-**Professions**
+**[Professions](https://github.com/iBaminian/BamcraftWiki/wiki/Professions)**
 
 * [Mining](https://github.com/iBaminian/BamcraftWiki/wiki/Mining)
 
