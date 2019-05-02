@@ -9,5 +9,5 @@
 
 
 **Server-side**
-*[Data Persistance] (https://github.com/iBaminian/BamcraftWiki/wiki/Data_Persistance)**
+*[Data Persistance] (https://github.com/iBaminian/BamcraftWiki/wiki/Data_Persistance)
 
