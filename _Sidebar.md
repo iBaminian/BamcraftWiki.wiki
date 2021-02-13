@@ -1,5 +1,5 @@
 **Equipment**
-
+* [Drops](https://github.com/iBaminian/BamcraftWiki/wiki/Drops)
 * [Weapons](https://github.com/iBaminian/BamcraftWiki/wiki/Weapons)
 * [Armor](https://github.com/iBaminian/BamcraftWiki/wiki/Armor)
 
