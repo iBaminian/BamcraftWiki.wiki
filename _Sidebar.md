@@ -1,4 +1,4 @@
-**Items(https://github.com/iBaminian/BamcraftWiki/wiki/Items)**
+**[Items](https://github.com/iBaminian/BamcraftWiki/wiki/Items)**
 * [Gems](https://github.com/iBaminian/BamcraftWiki/wiki/Gems)
 * [Weapons](https://github.com/iBaminian/BamcraftWiki/wiki/Weapons)
 * [Armor](https://github.com/iBaminian/BamcraftWiki/wiki/Armor)
